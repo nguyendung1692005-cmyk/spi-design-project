@@ -1,0 +1,6 @@
+%Warning-UNUSEDPARAM: /home/hung/Desktop/OpenLane/openlane/my_design/SPI/src/SPI_Periphery.sv:9:11: Parameter is not used: 'PAUSE'
+                                                                                                  : ... note: In instance 'SPI.SPI_P_0'
+    9 | parameter PAUSE=10;                                
+      |           ^~~~~
+                      ... For warning description see https://verilator.org/warn/UNUSEDPARAM?v=5.018
+                      ... Use "/* verilator lint_off UNUSEDPARAM */" and lint_on around source to disable this message.

@@ -1,0 +1,1 @@
+openroad -exit -no_splash -metrics /home/hung/Desktop/OpenLane/openlane/my_design/SPI/runs/RUN_2026-08-03_17-51-44/27-openroad-globalplacement/or_metrics_out.json /nix/store/d81rkxkj7zm9bi8gj44ws7cxi7vhq6yw-python3.11-openlane-2.3.10/lib/python3.11/site-packages/openlane/scripts/openroad/gpl.tcl

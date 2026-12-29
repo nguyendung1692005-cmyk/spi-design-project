@@ -1,0 +1,36 @@
+
+===========================================================================
+Violator List
+============================================================================
+[hold reg-reg] _663_/Q -> _742_/RESET_B : -0.371049
+[hold reg-reg] _664_/Q -> _629_/RESET_B : -0.357099
+[hold reg-reg] _662_/Q -> _721_/RESET_B : -0.341487
+[hold reg-reg] _662_/Q -> _720_/RESET_B : -0.341486
+[hold reg-reg] _662_/Q -> _703_/RESET_B : -0.341443
+[hold reg-reg] _665_/Q -> _652_/RESET_B : -0.339089
+[hold reg-reg] _665_/Q -> _654_/RESET_B : -0.339070
+[hold reg-reg] _665_/Q -> _653_/RESET_B : -0.338813
+[hold reg-reg] _664_/Q -> _642_/RESET_B : -0.135282
+[hold reg-reg] _664_/Q -> _643_/RESET_B : -0.135015
+[hold reg-reg] _663_/Q -> _745_/RESET_B : -0.115036
+[hold reg-reg] _663_/Q -> _741_/RESET_B : -0.114948
+[hold reg-reg] _663_/Q -> _744_/RESET_B : -0.114382
+[hold reg-reg] _663_/Q -> _743_/RESET_B : -0.114289
+[hold reg-reg] _663_/Q -> _732_/RESET_B : -0.114202
+[hold reg-reg] _663_/Q -> _731_/RESET_B : -0.114104
+[hold reg-reg] _663_/Q -> _730_/RESET_B : -0.114085
+[hold reg-reg] _663_/Q -> _729_/RESET_B : -0.114075
+[hold reg-reg] _663_/Q -> _728_/RESET_B : -0.114005
+[hold reg-reg] _663_/Q -> _726_/RESET_B : -0.113951
+[hold reg-reg] _663_/Q -> _727_/RESET_B : -0.113950
+[hold reg-reg] _663_/Q -> _725_/RESET_B : -0.113948
+[hold reg-reg] _662_/Q -> _719_/RESET_B : -0.110555
+[hold reg-reg] _662_/Q -> _704_/RESET_B : -0.110497
+[hold reg-reg] _665_/Q -> _657_/RESET_B : -0.073466
+[hold reg-reg] _665_/Q -> _651_/RESET_B : -0.072890
+Writing metric timing__hold_vio__count__corner:nom_tt_025C_1v80: 26
+Writing metric timing__hold_r2r__ws__corner:nom_tt_025C_1v80: -0.371049
+Writing metric timing__hold_r2r_vio__count__corner:nom_tt_025C_1v80: 26
+Writing metric timing__setup_vio__count__corner:nom_tt_025C_1v80: 0
+Writing metric timing__setup_r2r__ws__corner:nom_tt_025C_1v80: 7.695051
+Writing metric timing__setup_r2r_vio__count__corner:nom_tt_025C_1v80: 0
